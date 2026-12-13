@@ -1,0 +1,9 @@
+name = "plate-log-steps"
+main = "worker.js"
+compatibility_date = "2026-11-01"
+workers_dev = true
+
+# Filled in by `wrangler kv namespace create STEPS`.
+[[kv_namespaces]]
+binding = "STEPS"
+id = "c915b0a0197e47888c3d6aa3bfcdc480"
